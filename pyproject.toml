@@ -3,7 +3,7 @@ requires = ["setuptools >= 64", "setuptools_scm>=8"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "clarin_spf"
+name = "clarin-spf"
 dynamic = ["version"]
 description = "A Python package to interact with the CLARIN SPF API to retrieve the 'logged in' cookies necessary to potentially interact with APIs of services that require the authentication."
 readme = "README.md"
@@ -36,7 +36,7 @@ examples = [
 ]
 dev = [
     "build",
-    "clarin_spf[examples]",
+    "clarin-spf[examples]",
     "pytest",
     "ruff",
     "twine",
@@ -44,10 +44,10 @@ dev = [
 
 
 [project.urls]
-homepage = "https://github.com/BramVanroy/clarin_spf"
-documentation = "https://github.com/BramVanroy/clarin_spf"
-issues = "https://github.com/BramVanroy/clarin_spf/issues"
-repository = "https://github.com/BramVanroy/clarin_spf.git"
+homepage = "https://github.com/BramVanroy/clarin-spf"
+documentation = "https://github.com/BramVanroy/clarin-spf"
+issues = "https://github.com/BramVanroy/clarin-spf/issues"
+repository = "https://github.com/BramVanroy/clarin-spf.git"
 
 # TOOLS
 [tool.setuptools]
